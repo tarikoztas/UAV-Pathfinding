@@ -1,0 +1,36 @@
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
+credentials.*
+config.local.*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Loglar ve çıktılar
+*.log
+Logs/
+
+# Büyük/model/video dosyaları
+*.pt
+*.onnx
+*.engine
+*.avi
+*.mp4
+*.zip
